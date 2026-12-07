@@ -14,7 +14,9 @@ MODELES = ["gemini-flash-latest", "gemini-3.5-flash-lite"]
 # ✍️ EXERCICE 1 : remplace « À COMPLÉTER » par ta consigne pour Gemini.
 # Indique : son rôle, ce qu'il doit produire, la forme de la réponse, la langue.
 # Ne touche pas à la ligne {code} : c'est là que le code sera inséré.
-PROMPT = """À COMPLÉTER
+PROMPT = """Tu es dev full stack. Analyse le code ci-dessous et
+réponds en français, en 2 parties : 1. les bugs détectés, avec une explication courte ; 2.
+la solution à apporter
 
 Code à analyser :
 {code}
